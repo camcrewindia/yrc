@@ -28,7 +28,9 @@ class StaticSiteHandler(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self):
         if self.path == "/" or self.path.startswith("/?"):
-            self.path = "/index.php"
+            self.path = "/index.html"
+        elif ".php" in self.path:
+            self.path = self.path.replace(".php", ".html")
         return super().do_GET()
 
 
