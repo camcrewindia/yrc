@@ -37,7 +37,7 @@
 <link href="css/responsive-tabs.css" rel="stylesheet" type="text/css">
 <link rel="stylesheet" type="text/css" href="css/easy-responsive-tabs.css"/>        <link rel="stylesheet" type="text/css" href="css/inner.css" />
     <link rel="stylesheet" type="text/css" href="css/home-redesign.css?v=7" />
-    <link rel="stylesheet" type="text/css" href="css/inner-redesign.css?v=28" />
+    <link rel="stylesheet" type="text/css" href="css/inner-redesign.css?v=37" />
 </head>
 
 <body class="yrc-inner-page">
@@ -184,166 +184,102 @@
                 <h1>Gallery</h1>
             </div>
         </section>
-        <section class="inner-rac-bg yrc-gallery-section">
+        <section class="inner-rac-bg yrc-gallery-section yrc-mosaic-section">
             <div class="container">
-                <div class="yrc-col-shell">
-                    <div class="yrc-col-header">
-                        <h2>Captured Moments of Excellence</h2>
-                        <div class="gallery-tabs">
+                <div class="yrc-mosaic-wrap">
+                    <!-- Subtle vertical background guide lines -->
+                    <div class="yrc-mosaic-guides" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+
+                    <!-- 2026 Mosaic -->
+                    <div id="gallery2026" class="yrc-gallery-panel is-active">
+                        <div class="yrc-mosaic-grid">
+                            <div class="yrc-mcol yrc-mcol-1">
+                                <div class="yrc-mghost"></div>
+                                <button type="button" class="yrc-mtile" data-src="img/redesign/hero-lab.jpg" data-title="Molecular Biology Core"><img src="img/redesign/hero-lab.jpg" alt="Molecular Biology Core" loading="lazy" decoding="async" /></button>
+                                <button type="button" class="yrc-mtile" data-src="img/redesign/card-facilities.jpg" data-title="Analytical Instrumentation"><img src="img/redesign/card-facilities.jpg" alt="Analytical Instrumentation" loading="lazy" decoding="async" /></button>
+                            </div>
+                            <div class="yrc-mcol yrc-mcol-2">
+                                <button type="button" class="yrc-mtile" data-src="img/redesign/about-research.jpg" data-title="Translational Research"><img src="img/redesign/about-research.jpg" alt="Translational Research" loading="lazy" decoding="async" /></button>
+                                <button type="button" class="yrc-mtile" data-src="img/redesign/card-phd.jpg" data-title="Doctoral Fellowships"><img src="img/redesign/card-phd.jpg" alt="Doctoral Fellowships" loading="lazy" decoding="async" /></button>
+                            </div>
+                            <div class="yrc-mcol yrc-mcol-3">
+                                <div class="yrc-mghost"></div>
+                                <button type="button" class="yrc-mtile" data-src="img/redesign/card-incubator.jpg" data-title="Biotech Start-Ups"><img src="img/redesign/card-incubator.jpg" alt="Biotech Start-Ups" loading="lazy" decoding="async" /></button>
+                            </div>
+                            <div class="yrc-mcol yrc-mcol-4">
+                                <button type="button" class="yrc-mtile" data-src="img/redesign/card-iic.jpg" data-title="Innovation Council"><img src="img/redesign/card-iic.jpg" alt="Innovation Council" loading="lazy" decoding="async" /></button>
+                            </div>
+                            <div class="yrc-mcol yrc-mcol-5">
+                                <div class="yrc-mghost"></div>
+                                <button type="button" class="yrc-mtile" data-src="img/redesign/card-internship.jpg" data-title="Research Internships"><img src="img/redesign/card-internship.jpg" alt="Research Internships" loading="lazy" decoding="async" /></button>
+                            </div>
+                            <div class="yrc-mcol yrc-mcol-6">
+                                <button type="button" class="yrc-mtile" data-src="img/redesign/card-collaboration.jpg" data-title="Industry Conclave"><img src="img/redesign/card-collaboration.jpg" alt="Industry Conclave" loading="lazy" decoding="async" /></button>
+                            </div>
+                            <div class="yrc-mcol yrc-mcol-7">
+                                <div class="yrc-mghost"></div>
+                                <button type="button" class="yrc-mtile" data-src="img/redesign/card-ethics.jpg" data-title="Bioethics Symposium"><img src="img/redesign/card-ethics.jpg" alt="Bioethics Symposium" loading="lazy" decoding="async" /></button>
+                            </div>
+                            <div class="yrc-mcol yrc-mcol-8">
+                                <button type="button" class="yrc-mtile" data-src="img/redesign/card-awards.jpg" data-title="Excellence Awards"><img src="img/redesign/card-awards.jpg" alt="Excellence Awards" loading="lazy" decoding="async" /></button>
+                                <button type="button" class="yrc-mtile" data-src="img/funding/PhD-and-Fellowships.jpg" data-title="PhD Colloquium"><img src="img/funding/PhD-and-Fellowships.jpg" alt="PhD Colloquium" loading="lazy" decoding="async" /></button>
+                            </div>
+                            <div class="yrc-mcol yrc-mcol-9">
+                                <div class="yrc-mghost"></div>
+                                <button type="button" class="yrc-mtile" data-src="img/funding/Incubator-and-Start-Ups..jpg" data-title="Incubator Hub"><img src="img/funding/Incubator-and-Start-Ups..jpg" alt="Incubator Hub" loading="lazy" decoding="async" /></button>
+                                <button type="button" class="yrc-mtile" data-src="img/funding/Research-Internship.jpg" data-title="Lab Training"><img src="img/funding/Research-Internship.jpg" alt="Lab Training" loading="lazy" decoding="async" /></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2025 Mosaic -->
+                    <div id="gallery2025" class="yrc-gallery-panel">
+                        <div class="yrc-mosaic-grid">
+                            <div class="yrc-mcol yrc-mcol-1"><div class="yrc-mghost"></div><button type="button" class="yrc-mtile" data-src="img/redesign/card-internship.jpg" data-title="Internship Cohort 2025"><img src="img/redesign/card-internship.jpg" alt="Internship 2025" loading="lazy" decoding="async" /></button><button type="button" class="yrc-mtile" data-src="img/redesign/card-phd.jpg" data-title="PhD Research"><img src="img/redesign/card-phd.jpg" alt="PhD 2025" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-2"><button type="button" class="yrc-mtile" data-src="img/redesign/card-collaboration.jpg" data-title="Industry Conclave"><img src="img/redesign/card-collaboration.jpg" alt="Conclave" loading="lazy" decoding="async" /></button><button type="button" class="yrc-mtile" data-src="img/redesign/hero-lab.jpg" data-title="Lab Innovation"><img src="img/redesign/hero-lab.jpg" alt="Lab" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-3"><div class="yrc-mghost"></div><button type="button" class="yrc-mtile" data-src="img/redesign/card-awards.jpg" data-title="Awards 2025"><img src="img/redesign/card-awards.jpg" alt="Awards" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-4"><button type="button" class="yrc-mtile" data-src="img/redesign/card-ethics.jpg" data-title="Ethics Meet"><img src="img/redesign/card-ethics.jpg" alt="Ethics" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-5"><div class="yrc-mghost"></div><button type="button" class="yrc-mtile" data-src="img/redesign/about-research.jpg" data-title="Team Research"><img src="img/redesign/about-research.jpg" alt="Team" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-6"><button type="button" class="yrc-mtile" data-src="img/redesign/card-iic.jpg" data-title="IIC Bootcamp"><img src="img/redesign/card-iic.jpg" alt="IIC" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-7"><div class="yrc-mghost"></div><button type="button" class="yrc-mtile" data-src="img/redesign/card-facilities.jpg" data-title="Core Facilities"><img src="img/redesign/card-facilities.jpg" alt="Facilities" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-8"><button type="button" class="yrc-mtile" data-src="img/redesign/card-incubator.jpg" data-title="Tech Incubator"><img src="img/redesign/card-incubator.jpg" alt="Incubator" loading="lazy" decoding="async" /></button><button type="button" class="yrc-mtile" data-src="img/funding/Ethics-and-Biosafety-Committees.jpg" data-title="Biosafety Review"><img src="img/funding/Ethics-and-Biosafety-Committees.jpg" alt="Biosafety" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-9"><div class="yrc-mghost"></div><button type="button" class="yrc-mtile" data-src="img/funding/PhD-and-Fellowships.jpg" data-title="Fellowships 2025"><img src="img/funding/PhD-and-Fellowships.jpg" alt="Fellowships" loading="lazy" decoding="async" /></button><button type="button" class="yrc-mtile" data-src="img/funding/Institutions-Innovation-Council.jpg.jpeg" data-title="IIC Showcase"><img src="img/funding/Institutions-Innovation-Council.jpg.jpeg" alt="IIC Showcase" loading="lazy" decoding="async" /></button></div>
+                        </div>
+                    </div>
+
+                    <!-- Older Mosaic -->
+                    <div id="galleryOlder" class="yrc-gallery-panel">
+                        <div class="yrc-mosaic-grid">
+                            <div class="yrc-mcol yrc-mcol-1"><div class="yrc-mghost"></div><button type="button" class="yrc-mtile" data-src="img/funding/Incubator-and-Start-Ups..jpg" data-title="Incubator Archives"><img src="img/funding/Incubator-and-Start-Ups..jpg" alt="Incubator" loading="lazy" decoding="async" /></button><button type="button" class="yrc-mtile" data-src="img/funding/PhD-and-Fellowships.jpg" data-title="PhD Colloquium"><img src="img/funding/PhD-and-Fellowships.jpg" alt="PhD" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-2"><button type="button" class="yrc-mtile" data-src="img/funding/Research-Internship.jpg" data-title="Student Training"><img src="img/funding/Research-Internship.jpg" alt="Training" loading="lazy" decoding="async" /></button><button type="button" class="yrc-mtile" data-src="img/funding/Ethics-and-Biosafety-Committees.jpg" data-title="Ethics Committee"><img src="img/funding/Ethics-and-Biosafety-Committees.jpg" alt="Ethics" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-3"><div class="yrc-mghost"></div><button type="button" class="yrc-mtile" data-src="img/funding/Institutions-Innovation-Council.jpg.jpeg" data-title="IIC Archive"><img src="img/funding/Institutions-Innovation-Council.jpg.jpeg" alt="IIC" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-4"><button type="button" class="yrc-mtile" data-src="img/redesign/hero-lab.jpg" data-title="Research Lab"><img src="img/redesign/hero-lab.jpg" alt="Lab" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-5"><div class="yrc-mghost"></div><button type="button" class="yrc-mtile" data-src="img/redesign/card-facilities.jpg" data-title="Core Lab"><img src="img/redesign/card-facilities.jpg" alt="Core Lab" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-6"><button type="button" class="yrc-mtile" data-src="img/redesign/card-phd.jpg" data-title="Scholars"><img src="img/redesign/card-phd.jpg" alt="Scholars" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-7"><div class="yrc-mghost"></div><button type="button" class="yrc-mtile" data-src="img/redesign/card-collaboration.jpg" data-title="Partnerships"><img src="img/redesign/card-collaboration.jpg" alt="Partnerships" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-8"><button type="button" class="yrc-mtile" data-src="img/redesign/card-awards.jpg" data-title="Honours"><img src="img/redesign/card-awards.jpg" alt="Honours" loading="lazy" decoding="async" /></button><button type="button" class="yrc-mtile" data-src="img/redesign/about-research.jpg" data-title="Research Team"><img src="img/redesign/about-research.jpg" alt="Team" loading="lazy" decoding="async" /></button></div>
+                            <div class="yrc-mcol yrc-mcol-9"><div class="yrc-mghost"></div><button type="button" class="yrc-mtile" data-src="img/redesign/card-iic.jpg" data-title="Workshops"><img src="img/redesign/card-iic.jpg" alt="Workshops" loading="lazy" decoding="async" /></button><button type="button" class="yrc-mtile" data-src="img/redesign/card-incubator.jpg" data-title="Start-Ups"><img src="img/redesign/card-incubator.jpg" alt="Start-Ups" loading="lazy" decoding="async" /></button></div>
+                        </div>
+                    </div>
+
+                    <!-- Centered Editorial Block Tucked Under the Arch -->
+                    <div class="yrc-mosaic-center">
+                        <div class="gallery-tabs yrc-mosaic-tabs">
                             <button type="button" class="gallery-tab active" onclick="showGallery('gallery2026', this)">2026</button>
                             <button type="button" class="gallery-tab" onclick="showGallery('gallery2025', this)">2025</button>
                             <button type="button" class="gallery-tab" onclick="showGallery('galleryOlder', this)">Older</button>
                         </div>
-                    </div>
-
-                    <!-- 2026 Collections -->
-                    <div id="gallery2026" class="yrc-gallery-panel is-active">
-                        <div class="yrc-col-grid">
-                            <div class="yrc-col-card">
-                                <div class="yrc-col-main">
-                                    <img src="img/redesign/hero-lab.jpg" alt="Research Laboratories"  loading="lazy" decoding="async" />
-                                </div>
-                                <div class="yrc-col-thumbs">
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/hero-lab.jpg"><img src="img/redesign/hero-lab.jpg" alt="Lab 1"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-facilities.jpg"><img src="img/redesign/card-facilities.jpg" alt="Lab 2"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-phd.jpg"><img src="img/redesign/card-phd.jpg" alt="Lab 3"  loading="lazy" decoding="async" /></button>
-                                </div>
-                                <div class="yrc-col-foot">
-                                    <h4>Research Laboratories</h4>
-                                    <span class="yrc-col-count"><i class="fa-regular fa-image"></i> 18</span>
-                                </div>
-                            </div>
-
-                            <div class="yrc-col-card">
-                                <div class="yrc-col-main">
-                                    <img src="img/redesign/card-incubator.jpg" alt="Innovation &amp; Start-Ups"  loading="lazy" decoding="async" />
-                                </div>
-                                <div class="yrc-col-thumbs">
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-incubator.jpg"><img src="img/redesign/card-incubator.jpg" alt="Incubator 1"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-iic.jpg"><img src="img/redesign/card-iic.jpg" alt="Incubator 2"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-collaboration.jpg"><img src="img/redesign/card-collaboration.jpg" alt="Incubator 3"  loading="lazy" decoding="async" /></button>
-                                </div>
-                                <div class="yrc-col-foot">
-                                    <h4>Innovation &amp; Start-Ups</h4>
-                                    <span class="yrc-col-count"><i class="fa-regular fa-image"></i> 24</span>
-                                </div>
-                            </div>
-
-                            <div class="yrc-col-card">
-                                <div class="yrc-col-main">
-                                    <img src="img/redesign/about-research.jpg" alt="Fellowships &amp; Workshops"  loading="lazy" decoding="async" />
-                                </div>
-                                <div class="yrc-col-thumbs">
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/about-research.jpg"><img src="img/redesign/about-research.jpg" alt="Workshop 1"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-internship.jpg"><img src="img/redesign/card-internship.jpg" alt="Workshop 2"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-awards.jpg"><img src="img/redesign/card-awards.jpg" alt="Workshop 3"  loading="lazy" decoding="async" /></button>
-                                </div>
-                                <div class="yrc-col-foot">
-                                    <h4>Fellowships &amp; Workshops</h4>
-                                    <span class="yrc-col-count"><i class="fa-regular fa-image"></i> 15</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 2025 Collections -->
-                    <div id="gallery2025" class="yrc-gallery-panel">
-                        <div class="yrc-col-grid">
-                            <div class="yrc-col-card">
-                                <div class="yrc-col-main">
-                                    <img src="img/redesign/card-internship.jpg" alt="Internship Cohort 2025"  loading="lazy" decoding="async" />
-                                </div>
-                                <div class="yrc-col-thumbs">
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-internship.jpg"><img src="img/redesign/card-internship.jpg" alt="Internship 1"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-phd.jpg"><img src="img/redesign/card-phd.jpg" alt="Internship 2"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/hero-lab.jpg"><img src="img/redesign/hero-lab.jpg" alt="Internship 3"  loading="lazy" decoding="async" /></button>
-                                </div>
-                                <div class="yrc-col-foot">
-                                    <h4>Internship Cohort</h4>
-                                    <span class="yrc-col-count"><i class="fa-regular fa-image"></i> 14</span>
-                                </div>
-                            </div>
-
-                            <div class="yrc-col-card">
-                                <div class="yrc-col-main">
-                                    <img src="img/redesign/card-collaboration.jpg" alt="Industry Conclave"  loading="lazy" decoding="async" />
-                                </div>
-                                <div class="yrc-col-thumbs">
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-collaboration.jpg"><img src="img/redesign/card-collaboration.jpg" alt="Conclave 1"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-iic.jpg"><img src="img/redesign/card-iic.jpg" alt="Conclave 2"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-incubator.jpg"><img src="img/redesign/card-incubator.jpg" alt="Conclave 3"  loading="lazy" decoding="async" /></button>
-                                </div>
-                                <div class="yrc-col-foot">
-                                    <h4>Industry Conclave</h4>
-                                    <span class="yrc-col-count"><i class="fa-regular fa-image"></i> 19</span>
-                                </div>
-                            </div>
-
-                            <div class="yrc-col-card">
-                                <div class="yrc-col-main">
-                                    <img src="img/redesign/card-awards.jpg" alt="Awards &amp; Ethics"  loading="lazy" decoding="async" />
-                                </div>
-                                <div class="yrc-col-thumbs">
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-awards.jpg"><img src="img/redesign/card-awards.jpg" alt="Awards 1"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-ethics.jpg"><img src="img/redesign/card-ethics.jpg" alt="Awards 2"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/about-research.jpg"><img src="img/redesign/about-research.jpg" alt="Awards 3"  loading="lazy" decoding="async" /></button>
-                                </div>
-                                <div class="yrc-col-foot">
-                                    <h4>Awards &amp; Ethics</h4>
-                                    <span class="yrc-col-count"><i class="fa-regular fa-image"></i> 12</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Older Collections -->
-                    <div id="galleryOlder" class="yrc-gallery-panel">
-                        <div class="yrc-col-grid">
-                            <div class="yrc-col-card">
-                                <div class="yrc-col-main">
-                                    <img src="img/funding/Incubator-and-Start-Ups..jpg" alt="Incubator Archives"  loading="lazy" decoding="async" />
-                                </div>
-                                <div class="yrc-col-thumbs">
-                                    <button type="button" class="yrc-col-thumb" data-src="img/funding/Incubator-and-Start-Ups..jpg"><img src="img/funding/Incubator-and-Start-Ups..jpg" alt="Archive 1"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/funding/Institutions-Innovation-Council.jpg.jpeg"><img src="img/funding/Institutions-Innovation-Council.jpg.jpeg" alt="Archive 2"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-incubator.jpg"><img src="img/redesign/card-incubator.jpg" alt="Archive 3"  loading="lazy" decoding="async" /></button>
-                                </div>
-                                <div class="yrc-col-foot">
-                                    <h4>Incubator Archives</h4>
-                                    <span class="yrc-col-count"><i class="fa-regular fa-image"></i> 21</span>
-                                </div>
-                            </div>
-
-                            <div class="yrc-col-card">
-                                <div class="yrc-col-main">
-                                    <img src="img/funding/PhD-and-Fellowships.jpg" alt="PhD Colloquium"  loading="lazy" decoding="async" />
-                                </div>
-                                <div class="yrc-col-thumbs">
-                                    <button type="button" class="yrc-col-thumb" data-src="img/funding/PhD-and-Fellowships.jpg"><img src="img/funding/PhD-and-Fellowships.jpg" alt="PhD 1"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/funding/Research-Internship.jpg"><img src="img/funding/Research-Internship.jpg" alt="PhD 2"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-phd.jpg"><img src="img/redesign/card-phd.jpg" alt="PhD 3"  loading="lazy" decoding="async" /></button>
-                                </div>
-                                <div class="yrc-col-foot">
-                                    <h4>PhD Colloquium</h4>
-                                    <span class="yrc-col-count"><i class="fa-regular fa-image"></i> 16</span>
-                                </div>
-                            </div>
-
-                            <div class="yrc-col-card">
-                                <div class="yrc-col-main">
-                                    <img src="img/funding/Ethics-and-Biosafety-Committees.jpg" alt="Training &amp; Committees"  loading="lazy" decoding="async" />
-                                </div>
-                                <div class="yrc-col-thumbs">
-                                    <button type="button" class="yrc-col-thumb" data-src="img/funding/Ethics-and-Biosafety-Committees.jpg"><img src="img/funding/Ethics-and-Biosafety-Committees.jpg" alt="Ethics 1"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-ethics.jpg"><img src="img/redesign/card-ethics.jpg" alt="Ethics 2"  loading="lazy" decoding="async" /></button>
-                                    <button type="button" class="yrc-col-thumb" data-src="img/redesign/card-facilities.jpg"><img src="img/redesign/card-facilities.jpg" alt="Ethics 3"  loading="lazy" decoding="async" /></button>
-                                </div>
-                                <div class="yrc-col-foot">
-                                    <h4>Training &amp; Committees</h4>
-                                    <span class="yrc-col-count"><i class="fa-regular fa-image"></i> 11</span>
-                                </div>
-                            </div>
-                        </div>
+                        <h2>
+                            <span class="yrc-mhead-dark">Captured Moments</span>
+                            <span class="yrc-mhead-muted">of Research Excellence</span>
+                        </h2>
+                        <p>Explore multidisciplinary research, innovation workshops, and milestone moments across Yenepoya (Deemed to be University).</p>
+                        <button type="button" class="yrc-mosaic-cta" id="yrcMosaicOpenAll">
+                            <span>View All Photos</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -398,31 +334,32 @@
                     "img/redesign/card-awards.jpg"
                 ];
 
-                function openCollectionModal(card) {
-                    var titleEl = card.querySelector(".yrc-col-foot h4");
-                    var title = titleEl ? titleEl.textContent : "Gallery Collection";
+                function openActiveGalleryModal(clickedTile) {
+                    var activePanel = document.querySelector(".yrc-gallery-panel.is-active");
+                    if (!activePanel) return;
+                    var tiles = Array.prototype.slice.call(activePanel.querySelectorAll(".yrc-mtile"));
+                    var activeTab = document.querySelector(".gallery-tab.active");
+                    var yearLabel = activeTab ? activeTab.textContent.trim() : "2026";
                     var imgs = [];
-                    card.querySelectorAll(".yrc-col-thumb").forEach(function (t) {
+                    if (clickedTile) {
+                        var firstSrc = clickedTile.getAttribute("data-src");
+                        if (firstSrc) imgs.push(firstSrc);
+                    }
+                    tiles.forEach(function (t) {
                         var s = t.getAttribute("data-src");
                         if (s && imgs.indexOf(s) === -1) imgs.push(s);
                     });
-                    // Ensure a rich 6-photo popup grid per collection
-                    collectionExtras.forEach(function (extra) {
-                        if (imgs.length < 6 && imgs.indexOf(extra) === -1) {
-                            imgs.push(extra);
-                        }
-                    });
 
-                    modalTitle.textContent = title;
+                    modalTitle.textContent = "Gallery • " + yearLabel;
                     modalCount.textContent = imgs.length + " Photos";
                     modalGrid.innerHTML = "";
                     imgs.forEach(function (src, idx) {
                         var item = document.createElement("div");
                         item.className = "yrc-gal-modal-item";
-                        item.style.animationDelay = (idx * 0.25) + "s";
+                        item.style.animationDelay = (idx * 0.2) + "s";
                         var img = document.createElement("img");
                         img.src = src;
-                        img.alt = title + " " + (idx + 1);
+                        img.alt = yearLabel + " Gallery " + (idx + 1);
                         item.appendChild(img);
                         modalGrid.appendChild(item);
                     });
@@ -438,11 +375,18 @@
                     document.body.style.overflow = "";
                 }
 
-                document.querySelectorAll(".yrc-col-card").forEach(function (card) {
-                    card.addEventListener("click", function () {
-                        openCollectionModal(card);
+                document.querySelectorAll(".yrc-mtile").forEach(function (tile) {
+                    tile.addEventListener("click", function () {
+                        openActiveGalleryModal(tile);
                     });
                 });
+
+                var openAllBtn = document.getElementById("yrcMosaicOpenAll");
+                if (openAllBtn) {
+                    openAllBtn.addEventListener("click", function () {
+                        openActiveGalleryModal(null);
+                    });
+                }
 
                 if (closeBtn) closeBtn.addEventListener("click", closeCollectionModal);
                 if (modal) {

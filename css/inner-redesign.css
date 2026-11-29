@@ -3140,3 +3140,169 @@ body.yrc-has-bottom-nav footer.yrc-footer-redesign {
     min-height: 180px;
   }
 }
+
+
+/* ---------- 21. Staggered Arch Mosaic Gallery (gallery.html) ---------- */
+.yrc-mosaic-section {
+  background: #ffffff !important;
+  padding: clamp(28px, 4vw, 56px) 0 !important;
+}
+
+.yrc-mosaic-wrap {
+  position: relative;
+  padding: 12px 0 36px 0;
+}
+
+.yrc-mosaic-guides {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 12px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.yrc-mosaic-guides span {
+  border-left: 1px dashed rgba(15, 23, 42, 0.05);
+  border-right: 1px dashed rgba(15, 23, 42, 0.05);
+  height: 100%;
+}
+
+.yrc-mosaic-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.yrc-mcol {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Arch offsets matching reference silhouette */
+.yrc-mcol-1, .yrc-mcol-9 { margin-top: 24px; }
+.yrc-mcol-2, .yrc-mcol-8 { margin-top: 56px; }
+.yrc-mcol-3, .yrc-mcol-7 { margin-top: 12px; }
+.yrc-mcol-4, .yrc-mcol-6 { margin-top: 44px; }
+.yrc-mcol-5 { margin-top: 0px; }
+
+.yrc-mghost {
+  aspect-ratio: 3 / 2.2;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(241, 245, 249, 0.35) 0%, rgba(241, 245, 249, 0.75) 100%);
+  border: 1px solid rgba(15, 23, 42, 0.03);
+}
+
+.yrc-mtile {
+  border: 2px solid transparent;
+  padding: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 3 / 3.4;
+  background: #e2e8f0;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, border-color 0.25s ease;
+}
+
+.yrc-mtile:hover {
+  transform: perspective(600px) rotateY(-8deg) scale(1.07);
+  box-shadow: 0 22px 44px rgba(11, 135, 181, 0.22);
+  border-color: #94c83d;
+  z-index: 5;
+  position: relative;
+}
+
+.yrc-mtile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.yrc-mosaic-center {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 540px;
+  margin: -110px auto 0 auto;
+  padding-top: 12px;
+}
+
+.yrc-mosaic-tabs {
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.yrc-mosaic-center h2 {
+  font-size: clamp(28px, 3.2vw, 44px) !important;
+  font-weight: 700 !important;
+  line-height: 1.15 !important;
+  margin: 0 0 14px 0 !important;
+  letter-spacing: -0.02em;
+}
+
+.yrc-mhead-dark {
+  display: block;
+  color: #231F20;
+}
+
+.yrc-mhead-muted {
+  display: block;
+  color: #94a3b8;
+}
+
+.yrc-mosaic-center p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #4b5563;
+  margin: 0 auto 22px auto;
+  max-width: 440px;
+  text-align: center;
+}
+
+.yrc-mosaic-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #94c83d;
+  color: #231F20 !important;
+  border: none;
+  font-size: 13.5px;
+  font-weight: 700;
+  padding: 13px 26px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(148, 200, 61, 0.28);
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.yrc-mosaic-cta:hover {
+  background: #0b87b5;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 991.98px) {
+  .yrc-mosaic-guides {
+    display: none;
+  }
+  .yrc-mosaic-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  .yrc-mcol {
+    margin-top: 0 !important;
+  }
+  .yrc-mghost {
+    display: none;
+  }
+  .yrc-mosaic-center {
+    margin-top: 28px;
+  }
+}
