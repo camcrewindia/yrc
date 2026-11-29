@@ -37,7 +37,7 @@
 <link href="css/responsive-tabs.css" rel="stylesheet" type="text/css">
 <link rel="stylesheet" type="text/css" href="css/easy-responsive-tabs.css"/>        <link rel="stylesheet" type="text/css" href="css/inner.css" />
     <link rel="stylesheet" type="text/css" href="css/home-redesign.css?v=7" />
-    <link rel="stylesheet" type="text/css" href="css/inner-redesign.css?v=31" />
+    <link rel="stylesheet" type="text/css" href="css/inner-redesign.css?v=36" />
 </head>
 
 <body class="yrc-inner-page">
@@ -346,59 +346,124 @@
 
                 </div> -->
 
-                <div class="row g-4 vision-mission-showcase-row">
-                    <!-- Vision Card -->
-                    <div class="col-lg-6 col-12 d-flex">
-                        <div class="vm-card vm-card-vision">
-                            <div class="vm-card-header">
-                                <div class="vm-icon-circle vm-icon-vision" aria-hidden="true">
-                                    <i class="fa-solid fa-eye"></i>
-                                </div>
-                                <div class="vm-title-wrap">
-                                    <div class="vm-accent-bar vm-bar-vision"></div>
-                                    <h3 class="vm-title">Vision</h3>
-                                </div>
-                            </div>
-                            <div class="vm-card-body">
-                                <p class="vm-desc">
-                                    To create and sustain a rigorous enabling research environment
-                                    through strengthened institutional frameworks that promote
-                                    scholarly collaboration, innovation, contributing to
-                                    transformative knowledge.
-                                </p>
-                            </div>
-                            <div class="vm-watermark vm-watermark-vision" aria-hidden="true">
-                                <svg viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M110 120L185 45L235 95L275 60L320 120H110Z" fill="currentColor" fill-opacity="0.14"/>
-                                    <path d="M170 120L225 25L265 75L295 50L340 120H170Z" fill="currentColor" fill-opacity="0.22"/>
-                                    <path d="M0 120L75 70L135 120H0Z" fill="currentColor" fill-opacity="0.10"/>
-                                    <path d="M240 120L280 85L320 120H240Z" fill="currentColor" fill-opacity="0.28"/>
-                                </svg>
-                            </div>
-                        </div>
+                <div class="yrc-vm-showcase" id="yrcVmShowcase">
+                    <div class="yrc-vm-head">
+                        <span class="yrc-vm-eyebrow"><i class="fa-solid fa-circle"></i> 01 • VISION &amp; MISSION</span>
+                        <h2>Vision &amp; Mission</h2>
                     </div>
 
-                    <!-- Mission Card -->
-                    <div class="col-lg-6 col-12 d-flex">
-                        <div class="vm-card vm-card-mission">
-                            <div class="vm-card-header">
-                                <div class="vm-icon-circle vm-icon-mission" aria-hidden="true">
-                                    <i class="fa-solid fa-bullseye"></i>
-                                </div>
-                                <div class="vm-title-wrap">
-                                    <div class="vm-accent-bar vm-bar-mission"></div>
-                                    <h3 class="vm-title">Mission</h3>
+                    <div class="yrc-vm-stage">
+                        <button type="button" class="yrc-vm-nav yrc-vm-prev" id="yrcVmPrev" aria-label="Previous slide">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+
+                        <div class="yrc-vm-track">
+                            <!-- Slide 0: Vision -->
+                            <div class="yrc-vm-slide is-active" data-index="0">
+                                <div class="yrc-vm-card">
+                                    <div class="yrc-vm-visual is-vision">
+                                        <img src="img/redesign/hero-lab.jpg" alt="Vision" loading="lazy" decoding="async" />
+                                        <div class="yrc-vm-orb">
+                                            <i class="fa-solid fa-eye"></i>
+                                        </div>
+                                    </div>
+                                    <div class="yrc-vm-body">
+                                        <div class="yrc-vm-brand">
+                                            <span class="yrc-dual-dots"><span></span><span></span></span>
+                                            <span>R &amp; D Cell • Yenepoya</span>
+                                        </div>
+                                        <h3>Vision</h3>
+                                        <p>To create and sustain a rigorous enabling research environment through strengthened institutional frameworks that promote scholarly collaboration, innovation, contributing to transformative knowledge.</p>
+                                        <a href="#director-section" class="yrc-vm-link">
+                                            <span>Read More</span>
+                                            <span class="yrc-vm-link-ico"><i class="fa-solid fa-arrow-right"></i></span>
+                                        </a>
+                                        <div class="yrc-vm-metrics">
+                                            <div><strong>100%</strong><span>Research Integrity</span></div>
+                                            <div><strong>4+</strong><span>Centres of Excellence</span></div>
+                                            <div><strong>2008</strong><span>Established</span></div>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="vm-card-body">
-                                <ul class="vm-list">
-                                    <li>Enhance research productivity through an inspiring and supportive environment.</li>
-                                    <li>Strengthen higher education by integrating research, innovation and technology.</li>
-                                    <li>Foster collaboration among industry, academia and communities.</li>
-                                    <li>Support research excellence through funding and infrastructure.</li>
-                                </ul>
+
+                            <!-- Slide 1: Mission -->
+                            <div class="yrc-vm-slide is-next" data-index="1">
+                                <div class="yrc-vm-card">
+                                    <div class="yrc-vm-visual is-mission">
+                                        <img src="img/redesign/card-facilities.jpg" alt="Mission" loading="lazy" decoding="async" />
+                                        <div class="yrc-vm-orb">
+                                            <i class="fa-solid fa-bullseye"></i>
+                                        </div>
+                                    </div>
+                                    <div class="yrc-vm-body">
+                                        <div class="yrc-vm-brand">
+                                            <span class="yrc-dual-dots"><span></span><span></span></span>
+                                            <span>R &amp; D Cell • Yenepoya</span>
+                                        </div>
+                                        <h3>Mission</h3>
+                                        <ul class="yrc-vm-list">
+                                            <li>Enhance research productivity through an inspiring and supportive environment.</li>
+                                            <li>Strengthen higher education by integrating research, innovation and technology.</li>
+                                            <li>Foster collaboration among industry, academia and communities.</li>
+                                            <li>Support research excellence through funding and infrastructure.</li>
+                                        </ul>
+                                        <a href="seed-grants.html" class="yrc-vm-link">
+                                            <span>Explore Funding</span>
+                                            <span class="yrc-vm-link-ico"><i class="fa-solid fa-arrow-right"></i></span>
+                                        </a>
+                                        <div class="yrc-vm-metrics">
+                                            <div><strong>4</strong><span>Core Pillars</span></div>
+                                            <div><strong>90+</strong><span>Ongoing Grants</span></div>
+                                            <div><strong>5</strong><span>Committees</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2: Governance & NEP 2020 -->
+                            <div class="yrc-vm-slide is-prev" data-index="2">
+                                <div class="yrc-vm-card">
+                                    <div class="yrc-vm-visual is-gov">
+                                        <img src="img/redesign/card-collaboration.jpg" alt="Institutional Focus" loading="lazy" decoding="async" />
+                                        <div class="yrc-vm-orb">
+                                            <i class="fa-solid fa-compass"></i>
+                                        </div>
+                                    </div>
+                                    <div class="yrc-vm-body">
+                                        <div class="yrc-vm-brand">
+                                            <span class="yrc-dual-dots"><span></span><span></span></span>
+                                            <span>R &amp; D Cell • Yenepoya</span>
+                                        </div>
+                                        <h3>Institutional Focus</h3>
+                                        <p>Aligned with the National Education Policy 2020, the Cell strengthens research governance through role-based committees and a centralised Institutional Research Information System.</p>
+                                        <a href="research-committee.html" class="yrc-vm-link">
+                                            <span>View Committees</span>
+                                            <span class="yrc-vm-link-ico"><i class="fa-solid fa-arrow-right"></i></span>
+                                        </a>
+                                        <div class="yrc-vm-metrics">
+                                            <div><strong>NEP</strong><span>2020 Aligned</span></div>
+                                            <div><strong>IRIS</strong><span>Data Platform</span></div>
+                                            <div><strong>Global</strong><span>Best Practices</span></div>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
+
+                        <button type="button" class="yrc-vm-nav yrc-vm-next" id="yrcVmNext" aria-label="Next slide">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="yrc-vm-dots" id="yrcVmDots">
+                        <button type="button" class="yrc-vm-dot active" data-index="0" aria-label="Vision"></button>
+                        <button type="button" class="yrc-vm-dot" data-index="1" aria-label="Mission"></button>
+                        <button type="button" class="yrc-vm-dot" data-index="2" aria-label="Institutional Focus"></button>
+                    </div>
+
+                    <div class="yrc-vm-bottom-cta">
+                        <a href="index.html#research-center" class="yrc-vm-main-btn">Explore Research Centres</a>
                     </div>
                 </div>
 
@@ -830,6 +895,56 @@
                 } else {
                     counters.forEach(animateCounter);
                 }
+            })();
+
+            (function () {
+                var slides = Array.prototype.slice.call(document.querySelectorAll("#yrcVmShowcase .yrc-vm-slide"));
+                var dots = Array.prototype.slice.call(document.querySelectorAll("#yrcVmDots .yrc-vm-dot"));
+                var prevBtn = document.getElementById("yrcVmPrev");
+                var nextBtn = document.getElementById("yrcVmNext");
+                if (!slides.length) return;
+                var current = 0;
+                var vmTimer = null;
+
+                function updateCarousel(idx) {
+                    current = (idx + slides.length) % slides.length;
+                    var prevIdx = (current - 1 + slides.length) % slides.length;
+                    var nextIdx = (current + 1) % slides.length;
+                    slides.forEach(function (s, i) {
+                        s.classList.remove("is-active", "is-prev", "is-next");
+                        if (i === current) s.classList.add("is-active");
+                        else if (i === prevIdx) s.classList.add("is-prev");
+                        else if (i === nextIdx) s.classList.add("is-next");
+                    });
+                    dots.forEach(function (d, i) {
+                        d.classList.toggle("active", i === current);
+                    });
+                }
+
+                function startVmAutoplay() {
+                    if (vmTimer) clearInterval(vmTimer);
+                    vmTimer = setInterval(function () {
+                        updateCarousel(current + 1);
+                    }, 5000);
+                }
+
+                if (prevBtn) prevBtn.addEventListener("click", function () { updateCarousel(current - 1); startVmAutoplay(); });
+                if (nextBtn) nextBtn.addEventListener("click", function () { updateCarousel(current + 1); startVmAutoplay(); });
+                dots.forEach(function (d) {
+                    d.addEventListener("click", function () {
+                        updateCarousel(parseInt(d.getAttribute("data-index") || "0", 10));
+                        startVmAutoplay();
+                    });
+                });
+                slides.forEach(function (s) {
+                    s.addEventListener("click", function () {
+                        if (!s.classList.contains("is-active")) {
+                            updateCarousel(parseInt(s.getAttribute("data-index") || "0", 10));
+                            startVmAutoplay();
+                        }
+                    });
+                });
+                startVmAutoplay();
             })();
         </script>
 </body>
