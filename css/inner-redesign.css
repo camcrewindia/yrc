@@ -1,0 +1,2487 @@
+/* ==========================================================================
+   YRC Inner Pages Redesign (Matches Home Page Design System)
+   ========================================================================== */
+
+body.yrc-inner-page {
+  background: #ffffff;
+  color: #231F20;
+  font-family: "Ubuntu", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body.yrc-inner-page .site-container {
+  box-shadow: none;
+  background: #ffffff;
+}
+
+/* ---------- 1. Rounded Hero-Style Inner Banner ---------- */
+body.yrc-inner-page .inner-banner {
+  background: #0b1622 !important;
+  padding: 0 !important;
+  position: relative;
+  margin: 16px auto 24px auto !important;
+  width: calc(100% - 24px) !important;
+  max-width: 1296px !important;
+  border-radius: 28px !important;
+  overflow: hidden !important;
+  height: auto !important;
+  min-height: 0 !important;
+  box-shadow: 0 24px 56px rgba(15, 23, 42, 0.14);
+}
+
+body.yrc-inner-page .inner-banner::before {
+  display: none !important;
+  content: none !important;
+}
+
+body.yrc-inner-page .inner-banner > img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 28px !important;
+  opacity: 0.85;
+  filter: brightness(0.72) contrast(1.06);
+  z-index: 0;
+}
+
+body.yrc-inner-page .inner-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0 !important;
+  border-radius: 28px !important;
+  background: linear-gradient(
+    95deg,
+    rgba(9, 18, 28, 0.90) 0%,
+    rgba(11, 24, 38, 0.78) 46%,
+    rgba(11, 24, 38, 0.45) 75%,
+    rgba(11, 24, 38, 0.28) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+body.yrc-inner-page .inner-banner > .container {
+  position: relative;
+  z-index: 2;
+  min-height: clamp(220px, 26vw, 310px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(32px, 4vw, 56px) clamp(24px, 4vw, 52px);
+}
+
+body.yrc-inner-page .inner-banner > .container::before {
+  content: "Research and Development Cell, Yenepoya (Deemed to be University)";
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.84);
+  margin-bottom: 10px;
+  display: block;
+}
+
+body.yrc-inner-page .inner-banner h1 {
+  position: static !important;
+  transform: none !important;
+  color: #ffffff !important;
+  font-size: clamp(26px, 3vw, 42px) !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  margin: 0 !important;
+  text-align: left !important;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.28) !important;
+  max-width: 760px;
+}
+
+/* ---------- 2. Inner Content Sections & Typography ---------- */
+body.yrc-inner-page section:not(.inner-banner):not(.yrc-cta-section):not(.footer-mobile-bottom-menu-bg) {
+  padding-top: clamp(36px, 4vw, 56px);
+  padding-bottom: clamp(36px, 4vw, 56px);
+}
+
+body.yrc-inner-page section h2 {
+  font-size: clamp(22px, 2.2vw, 30px);
+  font-weight: 700;
+  color: #231F20;
+  letter-spacing: -0.015em;
+  margin-bottom: 16px;
+}
+
+body.yrc-inner-page section h3 {
+  font-size: clamp(18px, 1.5vw, 22px);
+  font-weight: 700;
+  color: #231F20;
+}
+
+body.yrc-inner-page section p {
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+/* ---------- 3. Cards, Boxes, Buttons, Tabs & Tables ---------- */
+body.yrc-inner-page .card,
+body.yrc-inner-page .vision-box,
+body.yrc-inner-page .mission-box,
+body.yrc-inner-page .objective-box,
+body.yrc-inner-page .committee-card,
+body.yrc-inner-page .rac-card,
+body.yrc-inner-page .policy-card,
+body.yrc-inner-page .gallery-item,
+body.yrc-inner-page .facility-card {
+  border-radius: 20px !important;
+  border: 1px solid rgba(15, 23, 42, 0.07) !important;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.04) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+body.yrc-inner-page .card:hover,
+body.yrc-inner-page .committee-card:hover,
+body.yrc-inner-page .rac-card:hover,
+body.yrc-inner-page .policy-card:hover,
+body.yrc-inner-page .facility-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 38px rgba(15, 23, 42, 0.08) !important;
+}
+
+body.yrc-inner-page .btn-one-full,
+body.yrc-inner-page .btn-four,
+body.yrc-inner-page .btn-primary {
+  background: linear-gradient(135deg, #0b87b5 0%, #65a817 100%) !important;
+  border: none !important;
+  border-radius: 999px !important;
+  color: #ffffff !important;
+  font-weight: 500 !important;
+  padding: 10px 24px !important;
+  box-shadow: 0 8px 20px rgba(11, 135, 181, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+body.yrc-inner-page .btn-one-full:hover,
+body.yrc-inner-page .btn-four:hover,
+body.yrc-inner-page .btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px rgba(11, 135, 181, 0.3);
+}
+
+body.yrc-inner-page .nav-pills .nav-link,
+body.yrc-inner-page .nav-tabs .nav-link {
+  border-radius: 999px !important;
+  color: #374151;
+  font-weight: 500;
+  padding: 9px 18px;
+  transition: all 0.2s ease;
+}
+
+body.yrc-inner-page .nav-pills .nav-link.active,
+body.yrc-inner-page .nav-tabs .nav-link.active {
+  background: linear-gradient(135deg, #0b87b5 0%, #65a817 100%) !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+}
+
+body.yrc-inner-page table.table {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.03);
+}
+
+body.yrc-inner-page table.table thead th {
+  background: #f3fafd;
+  color: #231F20;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+body.yrc-inner-page img.img-fluid {
+  border-radius: 16px;
+}
+
+/* ---------- 4. Mobile Adjustments ---------- */
+@media (max-width: 991.98px) {
+  body.yrc-inner-page .inner-banner {
+    margin-top: 88px !important;
+    padding-top: 0 !important;
+  }
+  body.yrc-inner-page .inner-banner > img,
+  body.yrc-inner-page .inner-banner::after {
+    top: 0 !important;
+    height: 100% !important;
+  }
+}
+
+
+/* ---------- 5. Capsule Team / Leadership Section (about-us.php) ---------- */
+.yrc-team-section {
+  padding: 48px 0 24px 0 !important;
+  background: transparent !important;
+}
+
+.yrc-team-section .row {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.yrc-team-head {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.yrc-team-head h2 {
+  font-size: clamp(24px, 2.4vw, 32px) !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0 0 14px 0 !important;
+}
+
+.yrc-team-divider {
+  display: inline-block;
+  width: 52px;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6BC4E8 0%, #8DC63F 100%);
+}
+
+.yrc-team-stage {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 26px 26px;
+}
+
+.yrc-team-backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  filter: drop-shadow(0 16px 36px rgba(15, 23, 42, 0.08));
+}
+
+.yrc-team-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 38px;
+  align-items: stretch;
+  justify-items: center;
+}
+
+.yrc-team-card {
+  width: 100%;
+  max-width: 278px;
+  min-height: 406px;
+  background: #f3f5f8;
+  border-radius: 999px;
+  padding: 20px 22px 32px 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: none;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.07);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+}
+
+@media (max-width: 991.98px) {
+  .yrc-team-stage {
+    padding: 0;
+  }
+  .yrc-team-backdrop {
+    display: none;
+  }
+  .yrc-team-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .yrc-team-card {
+    max-width: 300px;
+    border: 14px solid #7fa843;
+  }
+}
+
+.yrc-team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 42px rgba(15, 23, 42, 0.09);
+}
+
+.yrc-team-avatar {
+  width: 204px;
+  height: 204px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 24px auto;
+  background: #e5e7eb;
+  border: 4px solid #ffffff;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  flex-shrink: 0;
+}
+
+.yrc-team-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 50% !important;
+  display: block;
+}
+
+.yrc-team-card h3 {
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin: 0 0 8px 0 !important;
+}
+
+.yrc-team-card h4 {
+  font-size: 13.5px !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
+  color: #64748b !important;
+  margin: 0 0 22px 0 !important;
+  flex: 1;
+}
+
+.yrc-team-socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.yrc-team-socials a {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #231F20;
+  color: #ffffff !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.yrc-team-socials a:hover {
+  background: linear-gradient(135deg, #0b87b5 0%, #65a817 100%);
+  transform: translateY(-2px);
+}
+
+
+/* ---------- 6. Concentric Radial Organogram (about-us.php) ---------- */
+.yrc-org-section {
+  background: transparent !important;
+  border-radius: 0;
+  padding: 28px 0 12px 0 !important;
+  margin: 36px 0 16px 0;
+  border: none !important;
+  box-shadow: none !important;
+  overflow: visible;
+}
+
+.yrc-org-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.yrc-org-badge {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #94c83d;
+  color: #231F20;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  box-shadow: 0 6px 14px rgba(148, 200, 61, 0.28);
+}
+
+.yrc-org-head h3 {
+  font-size: clamp(24px, 2.4vw, 32px) !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  margin: 0 !important;
+}
+
+.yrc-org-board {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.yrc-org-hub-col {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.yrc-org-rings {
+  position: relative;
+  width: 332px;
+  height: 332px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.yrc-org-ring {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.yrc-org-ring.ring-3 {
+  width: 332px;
+  height: 332px;
+  background: rgba(148, 200, 61, 0.16);
+}
+
+.yrc-org-ring.ring-2 {
+  width: 278px;
+  height: 278px;
+  background: rgba(148, 200, 61, 0.34);
+}
+
+.yrc-org-ring.ring-1 {
+  width: 228px;
+  height: 228px;
+  background: #94c83d;
+  box-shadow: 0 12px 28px rgba(148, 200, 61, 0.28);
+}
+
+.yrc-org-core {
+  position: relative;
+  z-index: 2;
+  width: 184px;
+  height: 184px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+}
+
+.yrc-org-rac {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #231F20;
+  background: rgba(148, 200, 61, 0.22);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+  line-height: 1.25;
+}
+
+.yrc-org-core strong {
+  font-size: 22px;
+  font-weight: 700;
+  color: #231F20;
+  line-height: 1.2;
+}
+
+.yrc-org-core small {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #4b5563;
+  line-height: 1.35;
+  margin-top: 4px;
+}
+
+.yrc-org-lines {
+  width: 100%;
+  height: 84px;
+  display: block;
+}
+
+.yrc-org-lines path {
+  fill: none;
+  stroke: #94c83d;
+  stroke-width: 2.2;
+}
+
+.yrc-org-lines circle {
+  fill: #ffffff;
+  stroke: #94c83d;
+  stroke-width: 2.5;
+}
+
+.yrc-org-rows {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  width: 100%;
+}
+
+.yrc-org-row {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.yrc-org-card-primary {
+  flex: 1;
+  min-height: 146px;
+  background: #94c83d;
+  border-radius: 16px;
+  padding: 18px 16px;
+  color: #231F20 !important;
+  text-decoration: none !important;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 10px 22px rgba(148, 200, 61, 0.22);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.yrc-org-card-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(148, 200, 61, 0.34);
+}
+
+.yrc-org-card-primary .yrc-org-num {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(35, 31, 32, 0.72);
+}
+
+.yrc-org-card-primary h4 {
+  font-size: 14.5px !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  line-height: 1.4 !important;
+  margin: 8px 26px 12px 0 !important;
+}
+
+.yrc-org-sub {
+  font-size: 12px;
+  font-weight: 600;
+  color: #231F20;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.yrc-org-link-line {
+  width: 2px;
+  height: 18px;
+  background: #94c83d;
+  margin: 0 auto;
+  flex-shrink: 0;
+}
+
+.yrc-org-card-sub {
+  width: 100%;
+  min-height: 98px;
+  background: #ffffff;
+  border: 1.5px solid #94c83d;
+  border-radius: 16px;
+  padding: 16px 16px;
+  text-decoration: none !important;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.04);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.yrc-org-card-sub:hover {
+  transform: translateY(-2px);
+  border-color: #7ab024;
+  box-shadow: 0 12px 24px rgba(148, 200, 61, 0.2);
+}
+
+.yrc-org-card-sub .yrc-org-num {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.yrc-org-card-sub strong {
+  font-size: 14px;
+  font-weight: 700;
+  color: #231F20;
+  margin-bottom: 3px;
+}
+
+.yrc-org-card-sub small {
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.yrc-org-user-ico {
+  position: absolute;
+  bottom: 12px;
+  right: 14px;
+  font-size: 15px;
+  color: #7ab024;
+}
+
+@media (max-width: 991.98px) {
+  .yrc-org-board {
+    gap: 24px;
+  }
+  .yrc-org-lines {
+    display: none;
+  }
+  .yrc-org-rows {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .yrc-org-card-primary {
+    min-height: 96px;
+  }
+  .yrc-org-card-sub {
+    min-height: 76px;
+  }
+}
+
+
+/* ---------- 7. Extramural Grants & Funding Logos (funding-opportunities.php) ---------- */
+.yrc-funding-intro {
+  background: #ffffff !important;
+  padding-bottom: 24px !important;
+}
+
+.yrc-funding-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.yrc-funding-topbar h2 {
+  margin: 0 !important;
+}
+
+.yrc-funding-topbar .extramural-tabs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 0 !important;
+}
+
+.yrc-funding-topbar .extramural-tabs a {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 20px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #374151;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.yrc-funding-topbar .extramural-tabs a:hover {
+  border-color: #94c83d;
+  color: #231F20;
+}
+
+.yrc-funding-topbar .extramural-tabs a.active {
+  background: #94c83d !important;
+  border-color: #94c83d !important;
+  color: #231F20 !important;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(148, 200, 61, 0.26);
+}
+
+.yrc-funding-hero-card {
+  background: #f8fafc;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.05);
+}
+
+.yrc-funding-photo {
+  height: 100%;
+  min-height: 240px;
+}
+
+.yrc-funding-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.yrc-funding-copy {
+  padding: clamp(24px, 3.5vw, 44px);
+}
+
+.yrc-funding-pill {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #231F20;
+  background: rgba(148, 200, 61, 0.24);
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.yrc-funding-copy p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #374151;
+  margin: 0;
+  text-align: justify;
+}
+
+.yrc-funding-logos-section {
+  background: #f6f9fc !important;
+  border-radius: 26px;
+  max-width: 1296px;
+  width: calc(100% - 24px);
+  margin: 12px auto 32px auto;
+  padding: clamp(32px, 4vw, 52px) clamp(18px, 3vw, 36px) !important;
+}
+
+.yrc-funding-logos-head {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.yrc-funding-logos-head h3 {
+  font-size: clamp(20px, 2vw, 26px) !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  margin: 0 !important;
+}
+
+.yrc-funding-logos-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.yrc-funding-logos-grid .funding-logo-box {
+  background: #ffffff !important;
+  border-radius: 16px !important;
+  height: 112px !important;
+  padding: 16px 20px !important;
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.03);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.yrc-funding-logos-grid .funding-logo-box:hover {
+  transform: translateY(-4px);
+  border-color: #94c83d;
+  box-shadow: 0 14px 28px rgba(148, 200, 61, 0.16);
+}
+
+.yrc-funding-logos-grid .funding-logo-box img {
+  max-height: 72px;
+  max-width: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 991.98px) {
+  .yrc-funding-logos-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .yrc-funding-logos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .yrc-funding-logos-grid .funding-logo-box {
+    height: 96px !important;
+    padding: 12px 14px !important;
+  }
+}
+
+
+/* ---------- 8. Institutional Policies Page (research-policiy.php) ---------- */
+.yrc-policies-section {
+  background: #ffffff !important;
+}
+
+.yrc-policy-featured {
+  background: #f8fafc;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.05);
+  margin-bottom: 28px;
+}
+
+.yrc-policy-featured-img {
+  height: 100%;
+  min-height: 260px;
+}
+
+.yrc-policy-featured-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.yrc-policy-featured-body {
+  padding: clamp(24px, 3.5vw, 44px);
+}
+
+.yrc-policy-featured-body h3 {
+  font-size: clamp(21px, 2vw, 26px) !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  margin: 0 0 12px 0 !important;
+}
+
+.yrc-policy-featured-body p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #4b5563;
+  margin: 0 0 24px 0;
+  text-align: justify;
+}
+
+.yrc-policy-badge {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #231F20;
+  background: rgba(148, 200, 61, 0.24);
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.yrc-policy-card {
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.04);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.yrc-policy-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 42px rgba(15, 23, 42, 0.08);
+  border-color: rgba(148, 200, 61, 0.45);
+}
+
+.yrc-policy-thumb {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #f1f5f9;
+}
+
+.yrc-policy-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.yrc-policy-card:hover .yrc-policy-thumb img {
+  transform: scale(1.04);
+}
+
+.yrc-policy-body {
+  padding: 24px 26px 26px 26px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.yrc-policy-body .yrc-policy-badge {
+  align-self: flex-start;
+}
+
+.yrc-policy-body h3 {
+  font-size: 19px !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  margin: 0 0 10px 0 !important;
+}
+
+.yrc-policy-body p {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: #4b5563;
+  margin: 0 0 22px 0;
+  text-align: justify;
+  flex: 1;
+}
+
+.yrc-policy-footer {
+  margin-top: auto;
+}
+
+.yrc-policy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #94c83d;
+  color: #231F20 !important;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 11px 22px;
+  border-radius: 999px;
+  text-decoration: none !important;
+  box-shadow: 0 8px 18px rgba(148, 200, 61, 0.24);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.yrc-policy-btn:hover {
+  background: #84b82e;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(148, 200, 61, 0.34);
+}
+
+
+/* ---------- 9. Policies v2 4-Per-Row Cards (Reference Card Design) ---------- */
+.yrc-policy-v2-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 10px 10px 18px 10px;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.07);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, border-color 0.32s ease;
+}
+
+.yrc-policy-v2-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 24px 48px rgba(11, 135, 181, 0.14);
+  border-color: rgba(107, 196, 232, 0.45);
+}
+
+.yrc-policy-v2-thumb {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: #0b1622;
+}
+
+.yrc-policy-v2-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 22, 34, 0.04) 0%,
+    rgba(11, 22, 34, 0.42) 52%,
+    rgba(11, 22, 34, 0.92) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.yrc-policy-v2-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.yrc-policy-v2-card:hover .yrc-policy-v2-thumb img {
+  transform: scale(1.07);
+}
+
+.yrc-policy-v2-icon {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  color: #0b87b5 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  text-decoration: none !important;
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.15);
+  transition: transform 0.22s ease, background-color 0.22s ease, color 0.22s ease;
+}
+
+.yrc-policy-v2-icon:hover {
+  transform: scale(1.08);
+  background: #94c83d;
+  color: #231F20 !important;
+}
+
+.yrc-policy-v2-body {
+  padding: 16px 10px 4px 10px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.yrc-policy-v2-head {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 14px;
+  z-index: 2;
+  margin: 0;
+}
+
+.yrc-policy-v2-head h3 {
+  font-size: 21px !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  line-height: 1.25 !important;
+  margin: 0 0 4px 0 !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.yrc-policy-v2-head span {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
+  display: block;
+}
+
+.yrc-policy-v2-body p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #4b5563;
+  margin: 0 0 18px 0;
+  text-align: justify;
+  flex: 1;
+}
+
+.yrc-policy-v2-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #0b87b5 0%, #65a817 100%);
+  color: #ffffff !important;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 5px 5px 5px 18px;
+  border-radius: 999px;
+  text-decoration: none !important;
+  box-shadow: 0 8px 20px rgba(11, 135, 181, 0.22);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+}
+
+.yrc-policy-v2-cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px rgba(11, 135, 181, 0.32);
+  filter: brightness(1.04);
+}
+
+.yrc-policy-v2-arrow {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #231F20;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  transition: transform 0.22s ease;
+}
+
+.yrc-policy-v2-cta:hover .yrc-policy-v2-arrow {
+  transform: translateX(2px);
+}
+
+
+/* ---------- 10. Seed Grants Application Procedure (seed-grants.php) ---------- */
+.yrc-proc-section {
+  background: #f6f9fc !important;
+  border-radius: 26px;
+  max-width: 1296px;
+  width: calc(100% - 24px);
+  margin: 24px auto !important;
+  padding: clamp(32px, 4vw, 52px) clamp(18px, 3vw, 36px) !important;
+}
+
+.yrc-proc-head {
+  text-align: center;
+  margin-bottom: 34px;
+}
+
+.yrc-proc-pill {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #231F20;
+  background: rgba(148, 200, 61, 0.24);
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.yrc-proc-head h2 {
+  margin: 0 !important;
+  color: #231F20 !important;
+}
+
+.yrc-proc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.yrc-proc-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px 18px;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 124px;
+  transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+}
+
+.yrc-proc-card:hover {
+  transform: translateY(-4px);
+  border-color: #94c83d;
+  box-shadow: 0 16px 32px rgba(148, 200, 61, 0.16);
+}
+
+.yrc-proc-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.yrc-proc-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: #94c83d;
+  color: #231F20;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.yrc-proc-arrow {
+  font-size: 12px;
+  color: #94a3b8;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.yrc-proc-card:hover .yrc-proc-arrow {
+  color: #0b87b5;
+  transform: translateX(3px);
+}
+
+.yrc-proc-card h4 {
+  font-size: 14.5px !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+  color: #231F20 !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 991.98px) {
+  .yrc-proc-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .yrc-proc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ---------- 11. Seed Grant Documents & Email Bar (seed-grants.php) ---------- */
+.yrc-seed-docs-section {
+  background: #ffffff !important;
+  padding: clamp(32px, 4vw, 52px) 0 !important;
+}
+
+.yrc-seed-docs-head {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.yrc-seed-docs-head h3 {
+  font-size: clamp(20px, 2vw, 26px) !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  margin: 0 !important;
+}
+
+.yrc-seed-docs-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.yrc-seed-doc-card {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.04);
+  padding: 24px 16px 20px 16px;
+  text-align: center;
+  text-decoration: none !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.yrc-seed-doc-card:hover {
+  transform: translateY(-5px);
+  border-color: #94c83d;
+  box-shadow: 0 18px 38px rgba(148, 200, 61, 0.16);
+}
+
+.yrc-seed-doc-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: rgba(148, 200, 61, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.yrc-seed-doc-card:hover .yrc-seed-doc-icon {
+  transform: scale(1.06);
+}
+
+.yrc-seed-doc-icon img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.yrc-seed-doc-card h4 {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+  color: #231F20 !important;
+  margin: 0 0 18px 0 !important;
+  flex: 1;
+}
+
+.yrc-seed-doc-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #231F20;
+  background: rgba(148, 200, 61, 0.22);
+  padding: 7px 14px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+}
+
+.yrc-seed-doc-card:hover .yrc-seed-doc-pill {
+  background: #94c83d;
+}
+
+.yrc-seed-email-bar {
+  margin-top: 26px;
+  background: #231F20;
+  border-radius: 18px;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+}
+
+.yrc-seed-email-ico {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #94c83d;
+  color: #231F20;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.yrc-seed-email-bar p {
+  margin: 0 !important;
+  font-size: 14.5px;
+  color: rgba(255, 255, 255, 0.9) !important;
+  text-align: center;
+}
+
+.yrc-seed-email-bar a {
+  color: #94c83d !important;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(148, 200, 61, 0.6);
+}
+
+.yrc-seed-email-bar a:hover {
+  color: #ffffff !important;
+  border-bottom-color: #ffffff;
+}
+
+@media (max-width: 1199.98px) {
+  .yrc-seed-docs-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .yrc-seed-docs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ---------- 12. Ongoing & Completed Projects + Sticky Filter Sidebar ---------- */
+body.yrc-inner-page .site-container {
+  overflow-x: clip;
+}
+
+.yrc-projects-section {
+  background: #ffffff !important;
+  padding-bottom: 48px !important;
+}
+
+.yrc-filter-sidebar {
+  position: sticky;
+  top: 92px;
+  background: #ffffff;
+  border-radius: 22px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.05);
+  padding: 22px 20px;
+  max-height: calc(100vh - 112px);
+  overflow-y: auto;
+}
+
+.yrc-filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.yrc-filter-header h3 {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  margin: 0 !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.yrc-filter-header h3 i {
+  color: #7ab024;
+  font-size: 14px;
+}
+
+.yrc-filter-reset {
+  background: transparent;
+  border: none;
+  color: #0b87b5;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 999px;
+  transition: background-color 0.18s ease;
+}
+
+.yrc-filter-reset:hover {
+  background: #eef9fd;
+}
+
+.yrc-filter-count {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #64748b;
+  background: #f8fafc;
+  padding: 7px 12px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.yrc-filter-count strong {
+  color: #231F20;
+}
+
+.yrc-filter-group {
+  margin-bottom: 18px;
+}
+
+.yrc-filter-group:last-child {
+  margin-bottom: 0;
+}
+
+.yrc-filter-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #475569;
+  margin-bottom: 10px;
+}
+
+.yrc-filter-search {
+  width: 100%;
+  padding: 9px 12px;
+  font-size: 13px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  color: #231F20;
+  background: #f8fafc;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.yrc-filter-search:focus {
+  border-color: #94c83d;
+  background: #ffffff;
+}
+
+.yrc-year-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.yrc-year-chip {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #374151;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.yrc-year-chip:hover {
+  border-color: #94c83d;
+  color: #231F20;
+}
+
+.yrc-year-chip.active {
+  background: #94c83d;
+  border-color: #94c83d;
+  color: #231F20;
+  font-weight: 700;
+}
+
+.yrc-dept-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.yrc-dept-btn {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 7px 10px;
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: #4b5563;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.yrc-dept-btn:hover {
+  background: #f8fafc;
+  color: #231F20;
+}
+
+.yrc-dept-btn.active {
+  background: rgba(148, 200, 61, 0.2);
+  border-color: rgba(148, 200, 61, 0.45);
+  color: #231F20;
+  font-weight: 600;
+}
+
+.yrc-dept-btn span.yrc-dept-cnt {
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748b;
+  background: #f1f5f9;
+  padding: 1px 7px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.yrc-dept-btn.active span.yrc-dept-cnt {
+  background: #94c83d;
+  color: #231F20;
+}
+
+.yrc-project-card {
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.yrc-project-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(148, 200, 61, 0.55);
+  box-shadow: 0 16px 34px rgba(15, 23, 42, 0.08);
+}
+
+.yrc-project-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.yrc-project-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  background: #f1f5f9;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.yrc-project-year {
+  font-size: 12px;
+  font-weight: 700;
+  color: #231F20;
+  background: #94c83d;
+  padding: 3px 11px;
+  border-radius: 999px;
+}
+
+.yrc-project-title {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  line-height: 1.48 !important;
+  color: #231F20 !important;
+  margin: 0 0 16px 0 !important;
+  flex: 1;
+}
+
+.yrc-project-meta {
+  padding-top: 12px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.yrc-project-meta-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #4b5563;
+}
+
+.yrc-project-meta-row i {
+  margin-top: 3px;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.yrc-project-meta-row i.fa-user {
+  color: #0b87b5;
+}
+
+.yrc-project-meta-row i.fa-building-columns {
+  color: #7ab024;
+}
+
+.yrc-projects-empty {
+  text-align: center;
+  padding: 48px 24px;
+  background: #f8fafc;
+  border-radius: 20px;
+  border: 1px dashed #cbd5e1;
+  display: none;
+}
+
+.yrc-projects-empty.is-visible {
+  display: block;
+}
+
+@media (max-width: 991.98px) {
+  .yrc-filter-sidebar {
+    position: static;
+    max-height: none;
+    margin-bottom: 16px;
+  }
+}
+
+.yrc-project-col.is-filtered-out {
+  display: none !important;
+}
+
+/* Fix position: sticky by using overflow-x: clip instead of hidden on html/body */
+html:has(body.yrc-inner-page),
+body.yrc-inner-page {
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+}
+
+/* Mobile Floating Bottom Filter & Search Bar */
+.yrc-mobile-filter-bar {
+  display: none;
+}
+
+@media (max-width: 991.98px) {
+  .yrc-filter-sidebar-col {
+    display: none !important;
+  }
+  body.yrc-projects-page .footer-mobile-bottom-menu-bg {
+    display: none !important;
+  }
+  body.yrc-projects-page footer.yrc-footer-redesign {
+    padding-bottom: 130px !important;
+  }
+  .yrc-mobile-filter-bar {
+    display: block;
+    position: fixed;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    z-index: 1045;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(15, 23, 42, 0.12);
+    border-radius: 20px;
+    padding: 10px 12px;
+    box-shadow: 0 14px 36px rgba(15, 23, 42, 0.18);
+  }
+  .yrc-mob-search-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .yrc-mob-search-wrap {
+    position: relative;
+    flex: 1;
+  }
+  .yrc-mob-search-wrap i {
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    color: #64748b;
+  }
+  .yrc-mob-search-input {
+    width: 100%;
+    padding: 8px 10px 8px 30px;
+    font-size: 13px;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #231F20;
+  }
+  .yrc-mob-search-input:focus {
+    border-color: #94c83d;
+    background: #ffffff;
+  }
+  .yrc-mob-count {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #231F20;
+    background: #94c83d;
+    padding: 6px 10px;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+  .yrc-mob-select-row {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr auto;
+    gap: 7px;
+  }
+  .yrc-mob-select {
+    width: 100%;
+    padding: 6px 8px;
+    font-size: 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #231F20;
+    text-overflow: ellipsis;
+  }
+  .yrc-mob-reset {
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #231F20;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+}
+
+.yrc-projects-section,
+.yrc-projects-section > .container,
+.yrc-projects-section > .container > .row,
+.yrc-filter-sidebar-col {
+  overflow: visible !important;
+}
+
+
+/* ---------- 13. Floating Horizontal Section Nav Bar (seed-grants.php) ---------- */
+.yrc-scroll-target {
+  scroll-margin-top: 96px;
+}
+
+body.yrc-has-bottom-nav .footer-mobile-bottom-menu-bg {
+  display: none !important;
+}
+
+body.yrc-has-bottom-nav footer.yrc-footer-redesign {
+  padding-bottom: 100px !important;
+}
+
+.yrc-floating-sec-nav {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1045;
+  max-width: calc(100% - 24px);
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  border-radius: 999px;
+  padding: 6px 8px;
+  box-shadow: 0 14px 38px rgba(15, 23, 42, 0.16);
+}
+
+.yrc-floating-sec-track {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.yrc-floating-sec-track::-webkit-scrollbar {
+  display: none;
+}
+
+.yrc-sec-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #4b5563 !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.yrc-sec-pill:hover {
+  background: rgba(148, 200, 61, 0.16);
+  color: #231F20 !important;
+}
+
+.yrc-sec-pill.active {
+  background: #94c83d;
+  color: #231F20 !important;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(148, 200, 61, 0.28);
+}
+
+
+/* ---------- 14. Publications Archive Cards (publications.php) ---------- */
+.yrc-pub-section {
+  background: #ffffff !important;
+  padding: clamp(32px, 4vw, 52px) 0 !important;
+}
+
+.yrc-pub-head {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.yrc-pub-head h2 {
+  margin: 0 !important;
+  color: #231F20 !important;
+}
+
+.yrc-pub-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.yrc-pub-card {
+  background: #ffffff;
+  border-radius: 22px;
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.04);
+  padding: 26px 14px 22px 14px;
+  text-align: center;
+  text-decoration: none !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.yrc-pub-card:hover {
+  transform: translateY(-6px);
+  border-color: #94c83d;
+  box-shadow: 0 18px 38px rgba(148, 200, 61, 0.18);
+}
+
+.yrc-pub-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+  background: rgba(148, 200, 61, 0.16);
+  color: #65a817;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: 16px;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.yrc-pub-card:hover .yrc-pub-icon {
+  transform: scale(1.06);
+  background: #94c83d;
+  color: #231F20;
+}
+
+.yrc-pub-card h3 {
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  margin: 0 0 4px 0 !important;
+}
+
+.yrc-pub-sub {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 18px;
+  display: block;
+}
+
+.yrc-pub-pill {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #231F20;
+  background: rgba(148, 200, 61, 0.22);
+  padding: 7px 14px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+}
+
+.yrc-pub-card:hover .yrc-pub-pill {
+  background: #94c83d;
+}
+
+@media (max-width: 1199.98px) {
+  .yrc-pub-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .yrc-pub-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+
+
+/* ---------- 15. Minimal Editorial About Intro (about-us.php) ---------- */
+.yrc-about-intro {
+  margin-bottom: 36px;
+}
+
+.yrc-about-aside h2 {
+  font-size: clamp(24px, 2.4vw, 32px) !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  color: #231F20 !important;
+  margin: 0 0 14px 0 !important;
+}
+
+.yrc-about-line {
+  display: block;
+  width: 48px;
+  height: 3px;
+  border-radius: 999px;
+  background: #94c83d;
+  margin-bottom: 22px;
+}
+
+.yrc-about-mini {
+  background: #f8fafc;
+  border-radius: 18px;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.yrc-about-mini-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+  font-weight: 500;
+  color: #374151;
+}
+
+.yrc-about-mini-item i {
+  color: #7ab024;
+  margin-top: 3px;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.yrc-about-copy {
+  background: #ffffff;
+  border-radius: 22px;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.03);
+  padding: clamp(24px, 3vw, 36px);
+}
+
+.yrc-about-copy p {
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: #4b5563;
+  text-align: justify;
+  margin-bottom: 16px;
+}
+
+.yrc-about-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.yrc-about-copy p.yrc-about-lead {
+  padding-left: 16px;
+  border-left: 3px solid #94c83d;
+  color: #231F20;
+  font-weight: 500;
+}
+
+
+/* ---------- 16. Gallery Page Grid & Tabs (gallery.php) ---------- */
+.yrc-gallery-section {
+  background: #ffffff !important;
+}
+
+.yrc-gallery-section .gallery-tabs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.yrc-gallery-section .gallery-tab {
+  padding: 9px 22px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #374151;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.yrc-gallery-section .gallery-tab:hover {
+  border-color: #94c83d;
+  color: #231F20;
+}
+
+.yrc-gallery-section .gallery-tab.active {
+  background: #94c83d;
+  border-color: #94c83d;
+  color: #231F20;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(148, 200, 61, 0.26);
+}
+
+.yrc-gallery-panel {
+  display: none !important;
+}
+
+.yrc-gallery-panel.is-active {
+  display: block !important;
+}
+
+.yrc-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.yrc-gallery-card {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: #0b1622;
+  display: block;
+  text-decoration: none !important;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+}
+
+.yrc-gallery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 44px rgba(15, 23, 42, 0.14);
+}
+
+.yrc-gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.yrc-gallery-card:hover img {
+  transform: scale(1.06);
+}
+
+.yrc-gallery-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 22, 34, 0.02) 0%,
+    rgba(11, 22, 34, 0.35) 55%,
+    rgba(11, 22, 34, 0.88) 100%
+  );
+}
+
+.yrc-gallery-tag {
+  align-self: flex-start;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #231F20;
+  background: #94c83d;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.yrc-gallery-overlay h4 {
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  margin: 0 !important;
+  line-height: 1.3 !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 991.98px) {
+  .yrc-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .yrc-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ---------- 17. Collections-Style Gallery Cards (gallery.php) ---------- */
+.yrc-col-shell {
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  border: none;
+}
+
+.yrc-col-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.yrc-col-header h2 {
+  font-size: clamp(22px, 2.3vw, 30px) !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  margin: 0 !important;
+}
+
+.yrc-col-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.yrc-col-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 16px;
+  border: 1px solid rgba(15, 23, 42, 0.05);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.yrc-col-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(148, 200, 61, 0.45);
+  box-shadow: 0 20px 42px rgba(15, 23, 42, 0.09);
+}
+
+.yrc-col-main {
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: #e2e8f0;
+}
+
+.yrc-col-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.yrc-col-thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.yrc-col-thumb {
+  border: none;
+  padding: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: #f1f5f9;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.yrc-col-thumb:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+.yrc-col-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.yrc-col-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 0 4px 2px 4px;
+}
+
+.yrc-col-foot h4 {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  margin: 0 !important;
+}
+
+.yrc-col-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #0b87b5;
+  white-space: nowrap;
+}
+
+@media (max-width: 991.98px) {
+  .yrc-col-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .yrc-col-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ---------- 18. Gallery Collection Popup Modal (Floating + Hover Zoom) ---------- */
+.yrc-col-card {
+  cursor: pointer;
+}
+
+.yrc-gal-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1060;
+  background: rgba(11, 22, 34, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.yrc-gal-modal.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.yrc-gal-modal-dialog {
+  background: #ffffff;
+  border-radius: 26px;
+  width: 100%;
+  max-width: 1040px;
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: clamp(20px, 3vw, 32px);
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.35);
+  transform: scale(0.95);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.yrc-gal-modal.is-open .yrc-gal-modal-dialog {
+  transform: scale(1);
+}
+
+.yrc-gal-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.yrc-gal-modal-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.yrc-gal-modal-title-wrap h3 {
+  font-size: clamp(20px, 2vw, 26px) !important;
+  font-weight: 700 !important;
+  color: #231F20 !important;
+  margin: 0 !important;
+}
+
+.yrc-gal-modal-badge {
+  font-size: 12px;
+  font-weight: 700;
+  color: #231F20;
+  background: #94c83d;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.yrc-gal-modal-close {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #231F20;
+  font-size: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.yrc-gal-modal-close:hover {
+  background: #94c83d;
+  border-color: #94c83d;
+  transform: rotate(90deg);
+}
+
+@keyframes yrcGalFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.yrc-gal-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 8px 4px;
+}
+
+.yrc-gal-modal-item {
+  border-radius: 18px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: #0b1622;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+  animation: yrcGalFloat 3.6s ease-in-out infinite;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.yrc-gal-modal-item:hover {
+  animation-play-state: paused;
+  box-shadow: 0 22px 44px rgba(15, 23, 42, 0.24);
+  z-index: 2;
+}
+
+.yrc-gal-modal-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.yrc-gal-modal-item:hover img {
+  transform: scale(1.12);
+}
+
+@media (max-width: 991.98px) {
+  .yrc-gal-modal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .yrc-gal-modal-grid {
+    grid-template-columns: 1fr;
+  }
+}
